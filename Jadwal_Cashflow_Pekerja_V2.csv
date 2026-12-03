@@ -1,0 +1,9 @@
+﻿Tahap,Uraian Pekerjaan,Minggu Mulai,Minggu Selesai,Durasi (Minggu),Kebutuhan Pekerja,Biaya Material (Rp),Biaya Upah (Rp),Total Tahap (Rp),Cashflow Kumulatif (Rp),Checklist Pengawasan Kualitas
+Tahap 1,"Tahap 1: Persiapan, Galian & Pondasi Siap 2 Lt",M1,M2,2,"1 Mandor, 2 Tukang Batu, 3 Kenek (6 org)",22840000,11500000,34340000,34340000,"Bowplank siku 20×7m, galian 12 footplat 80×80, batu kali & sloof Ø12"
+Tahap 2,"Tahap 2: Struktur Kolom, Ring Balok & Dak Toren",M3,M4,2,"1 Mandor, 2 Tukang Besi/Batu, 3 Kenek (6 org)",22840000,11500000,34340000,68680000,"Cor 12 kolom 20×20, ring balok, stek besi siap L2 & dak toren belakang"
+Tahap 3,"Tahap 3: Pasang Bata Ringan, Roster & Plester",M5,M6,2,"1 Mandor, 3 Tukang Batu, 3 Kenek (7 org)",22243000,13600000,35843000,104523000,"Hebel 26 m³ (5 kamar, 5 KM, toko, parapet), roster pagar, plester 2 sisi"
+Tahap 4,"Tahap 4: Atap Baja Ringan, Kanopi & Tangga",M7,M8,2,Subkon Baja Ringan (3) + Tukang Las (2) + 2 Kenek,28860000,10500000,39360000,143883000,"Rangka C75 + spandek pasir, talang, kanopi parkir hollow, tangga belakang"
+Tahap 5,"Tahap 5: Plumbing, Instalasi Listrik & Plafon",M8,M9,2,2 Tukang MEP (Listrik/Pipa) + 2 Tukang Gypsum,42851000,9500000,52351000,196234000,"Pipa air bersih/kotor, septic tank, toren, kabel NYM, conduit, plafon gypsum"
+Tahap 6,"Tahap 6: Keramik Lantai/KM, Pintu, Jendela & Kaca",M10,M11,2,2 Tukang Keramik + Subkon Aluminium/Kaca (2) + 2 Kenek,51631000,11500000,63131000,259365000,"Keramik kamar/toko/5 KM, paving parkir, pasang 5 pintu/jendela & kaca toko"
+Tahap 7,"Tahap 7: Pengecatan, Lampu, Token PLN & Kartu Hotel",M11,M12,2,2 Tukang Cat + 1 Teknisi Listrik + 1 Kenek (4 org),8370000,7500000,15870000,275235000,"Sealer + cat interior/eksterior, waterproofing dak, lampu LED, 6 token PLN & 5 kartu hotel"
+TOTAL,Total Konstruksi (12 Minggu),M1,M12,12,Puncak 6–7 orang,199635000,75600000,275235000,275235000,Sisa cadangan Rp 24.765.000 dari budget Rp 300 Jt
